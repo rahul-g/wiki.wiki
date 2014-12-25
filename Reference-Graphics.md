@@ -1,1 +1,1 @@
-http://graphics.stanford.edu
+[Stanford University (Graphics Lab)](http://graphics.stanford.edu)
