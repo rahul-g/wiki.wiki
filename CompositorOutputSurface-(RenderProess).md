@@ -1,3 +1,11 @@
+ThreadProxy
+LayerTreeHostImpl
+DelegatingRenderer
+CompositorOutputSurface
+
+
+
+
 * content::CompositorOutputSurface::SwapBuffers(cc::CompositorFrame*)
 * cc::DelegatingRenderer::SwapBuffers(cc::CompositorFrameMetadata const&) 
 * cc::LayerTreeHostImpl::SwapBuffers(cc::LayerTreeHostImpl::FrameData const&) 
