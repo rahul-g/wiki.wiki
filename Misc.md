@@ -5,3 +5,5 @@
 [Box2D](http://download.tizen.org/misc/media/conference2014/slides/tdc2014-webphysics.pdf)
 
 [Git Tutorial](http://git-scm.com)
+
+[Cairo Performance](http://events.linuxfoundation.org/sites/events/files/slides/cairo_perf.pdf)
