@@ -22,3 +22,6 @@ Webgl CL Details
 
 [Making use of bindless variants mailbox produce/consume](https://codereview.chromium.org/310623004)
 
+[Defer the destruction of WebGraphicsContext3D due to mailboxes the compositor is using.](https://code.google.com/p/chromium/issues/detail?id=344393)
+
+[WebGL Context Lost/Restore tests are flaky on the GPU bots](https://code.google.com/p/chromium/issues/detail?id=365904)
