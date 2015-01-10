@@ -1,4 +1,4 @@
-* Webgl CL Details
+ Webgl CL Details
 
 * [WebGL: optimize to draw WebGL on external destination. e.g. 2D Canvas](https://codereview.chromium.org/665073002)
 
