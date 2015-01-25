@@ -1,5 +1,6 @@
 ## GPU roadmap in Chromium
 * [GPU architecture roadmap by Chromium-dev](http://www.chromium.org/developers/design-documents/gpu-accelerated-compositing-in-chrome/gpu-architecture-roadmap)
+* [gpu-wrangling](http://www.chromium.org/developers/how-tos/gpu-wrangling)
 
 ## Basics
 * [GPU Accelerated Compositing in Chrome](http://dev.chromium.org/developers/design-documents/gpu-accelerated-compositing-in-chrome)
