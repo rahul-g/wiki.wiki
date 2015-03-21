@@ -9,3 +9,5 @@
 [Git Tutorial](http://git-scm.com)
 
 [Cairo Performance](http://events.linuxfoundation.org/sites/events/files/slides/cairo_perf.pdf)
+
+[Contributing to Chromium: an illustrated guide](http://meowni.ca/posts/chromium-101/)
