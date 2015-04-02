@@ -1,0 +1,1 @@
+[git training](https://speakerdeck.com/notwaldorf/contributing-to-chromium)
