@@ -7,3 +7,5 @@
 [webgl-texture-utils](https://github.com/toji/webgl-texture-utils)
 
 [toji/webgl-texture-utils](https://github.com/toji/webgl-texture-utils)
+
+[blog.tojicode.com](http://blog.tojicode.com/2011/12/compressed-textures-in-webgl.html)
